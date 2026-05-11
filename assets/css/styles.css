@@ -1,15 +1,10 @@
-/*==================== GOOGLE FONTS ====================*/
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
 
-/*==================== VARIABLES CSS ====================*/
 :root {
     --header-height: 3rem;
 
-    /*========== Colors ==========*/
-    /* Change favorite color */
-    --hue-color: 250; /*Purple 250 - Green 142 - Blue 230 - Pink 340*/
+    --hue-color: 250;
 
-    /* HSL color mode */
     --first-color: hsl(var(--hue-color), 69%, 61%);
     --first-color-second: hsl(var(--hue-color), 69%, 61%);
     --first-color-alt: hsl(var(--hue-color), 57%, 53%);
@@ -23,10 +18,8 @@
     --scroll-bar-color: hsl(var(--hue-color), 12%, 90%);
     --scroll-thumb-color: hsl(var(--hue-color), 12%, 80%);
 
-    /*========== Font and typography ==========*/
     --body-font: 'Poppins', sans-serif;
 
-    /* .5rem = 8px, 1rem = 16px, 1.5rem = 24px ... */
     --big-font-size: 2rem;
     --h1-font-size: 1.5rem;
     --h2-font-size: 1.25rem;
@@ -35,12 +28,9 @@
     --small-font-size: .813rem;
     --smaller-font-size: .75rem;
 
-    /*========== Font weight ==========*/
     --font-medium: 500;
     --font-semi-bold: 600;
 
-    /*========== Margenes Bottom ==========*/
-    /* .25rem = 4px, .5rem = 8px, .75rem = 12px ... */
     --mb-0-25: .25rem;
     --mb-0-5: .5rem;
     --mb-0-75: .75rem;
@@ -50,13 +40,11 @@
     --mb-2-5: 2.5rem;
     --mb-3: 3rem;
 
-    /*========== z index ==========*/
     --z-tooltip: 10;
     --z-fixed: 100;
     --z-modal: 1000;
 }
 
-/* Font size for large devices */
 @media screen and (min-width: 968px) {
     :root {
         --big-font-size: 3rem;
@@ -69,9 +57,7 @@
     }
 }
 
-/*========== Variables Dark theme ==========*/
 body.dark-theme {
-  /* HSL color mode */
 --first-color-second: hsl(var(--hue-color), 30%, 8%);
 --title-color: hsl(var(--hue-color), 8%, 95%);
 --text-color: hsl(var(--hue-color), 8%, 45%);
@@ -87,7 +73,6 @@ body {
   transition: all 0.2s;
 }
 
-/*========== Button Dark/Light ==========*/
 .nav__btns {
   display: flex;
   align-items: center;
@@ -105,7 +90,6 @@ body {
   color: var(--first-color);
 }
 
-/*==================== BASE ====================*/
 * {
   box-sizing: border-box;
   padding: 0;
@@ -143,7 +127,6 @@ img {
   height: auto;
 }
 
-/*==================== REUSABLE CSS CLASSES ====================*/
 .section {
   padding: 2rem 0 4rem;
 }
@@ -183,7 +166,6 @@ img {
   text-align: center;
 }
 
-/*==================== LAYOUT ====================*/
 .container {
   max-width: 768px;
   margin-left: var(--mb-1-5);
@@ -205,7 +187,6 @@ img {
   background-color: var(--body-color);
 }
 
-/*==================== NAV ====================*/
 .nav{
   max-width: 968px;
   height: var(--header-height);
@@ -232,7 +213,6 @@ img {
   color: var(--first-color);
 }
 
-/*mobile devices*/
 @media screen and (max-width:767px){
   .nav__menu{
     position: fixed;
@@ -294,23 +274,20 @@ img {
 .nav__close:hover{
   color: var(--first-color-alt);
 }
-/* show menu */
+
 .show-menu{
   bottom: 0;
 }
 
-/* Active link */
 .active-link {
   color: var(--first-color);
 }
 
-/* Change background header */
 .scroll-header {
   box-shadow: 0 -1px 4px rgba(0,0,0, .15);
   
 }
 
-/*==================== HOME ====================*/
 .home__container {
   gap: 1rem;
 }
@@ -397,10 +374,6 @@ img {
   }
 }
 
-/* .home__scroll {
-  display: none;
-} */
-
 .home__scroll-button {
   color: var(--first-color);
   transition: .3s;
@@ -429,7 +402,6 @@ img {
 
 }
 
-/*==================== BUTTONS ====================*/
 .button {
   display: inline-block;
   background-color: var(--first-color);
@@ -472,8 +444,6 @@ img {
   color: var(--first-color-alt);
 }
 
-/*==================== ABOUT ====================*/
-/* Tighter gap between “My introduction” and the paragraph (overrides .section__subtitle margin) */
 .about.section .section__subtitle {
   margin-bottom: var(--mb-2-5);
 }
@@ -521,7 +491,6 @@ img {
   justify-content: center;
 }
 
-/*==================== SKILLS ====================*/
 .skills__container {
   row-gap: 0;
 }
@@ -633,7 +602,6 @@ img {
   width: 95%;
 }
 
-/* ML & AI */
 .skills__pytorch{
   width: 90%;
 }
@@ -666,7 +634,6 @@ img {
   width: 70%;
 }
 
-/* Frontend Development */
 .skills__react{
   width: 85%;
 }
@@ -683,7 +650,6 @@ img {
   width: 70%;
 }
 
-/* Backend Development */
 .skills__springboot{
   width: 100%;
 }
@@ -712,7 +678,6 @@ img {
   width: 80%;
 }
 
-/* Databases */
 .skills__mysql{
   width: 95%;
 }
@@ -733,7 +698,6 @@ img {
   width: 95%;
 }
 
-/* Cloud & Infrastructure */
 .skills__aws{
   width: 90%;
 }
@@ -750,7 +714,6 @@ img {
   width: 85%;
 }
 
-/* Development Tools */
 .skills__git{
   width: 90%;
 }
@@ -795,7 +758,6 @@ img {
   transform: rotate(-180deg);
 }
 
-/*==================== QUALIFICATION ====================*/
 .qualification__tabs {
   display: flex;
   justify-content: space-evenly;
@@ -839,12 +801,10 @@ img {
   color: var(--text-color-light);
 }
 
-/* Extra vertical space between timeline nodes (stretches the connector line) */
 .qualification__data:not(:last-child) .qualification__calendar {
   margin-bottom: var(--mb-2);
 }
 
-/* Different spacing for Education vs Work timelines */
 #education .qualification__data:not(:last-child) .qualification__calendar {
   margin-bottom: calc(var(--mb-2) * 0.8);
 }
@@ -882,14 +842,12 @@ img {
   color: var(--first-color)
 }
 
-/* Active Modal */
 .active-modal {
   opacity: 1;
   visibility: visible;
 }
 
 
-/*==================== PORTFOLIO ====================*/
 .portfolio__container {
   overflow: initial;
 }
@@ -924,39 +882,6 @@ img {
   transform: translateX(.25rem);
 }
 
-.swiper-button-prev::after, .swiper-button-next::after {
-  content: '';
-}
-
-.swiper-portfolio-icon {
-  font-size: 2rem;
-  color: var(--first-color);
-}
-
-.swiper-button-prev {
-  left: -.5rem;
-}
-
-.swiper-button-next {
-  right: -.5rem;
-}
-
-.swiper-container-horizontal > .swiper-pagination-bullets {
-  bottom: -2.5rem;
-}
-
-.swiper-pagination-bullet-active {
-  background-color: var(--first-color);
-
-}
-
-.swiper-button-prev, 
-.swiper-button-next,
-.swiper-pagination-bullet {
-  outline: none;
-}
-
-/*==================== BLOG / NEWS ====================*/
 .news__container{
   display: grid;
   justify-items: center;
@@ -977,7 +902,6 @@ img {
   padding: 1rem 1rem 1rem 0;
 }
 
-/* Line spans full content height (all items), not just the visible scroll viewport */
 .news__timeline{
   position: relative;
   padding: 0 1rem 0 2.75rem;
@@ -1009,7 +933,6 @@ img {
 
 .news__dot{
   position: absolute;
-  /* Move into the left gutter and center on the timeline line */
   left: calc(-1.95rem + 2px);
   top: .15rem;
   width: .9rem;
@@ -1031,7 +954,6 @@ img {
   line-height: 1.6;
 }
 
-/*==================== CONTACT ME ====================*/
 .contact__container {
   row-gap: 3rem;
 }
@@ -1079,7 +1001,6 @@ img {
   padding: .25rem .5rem .5rem 0;
 }
 
-/*==================== FOOTER ====================*/
 .footer {
   padding-top: 2rem;
 }
@@ -1115,7 +1036,6 @@ img {
   row-gap: 1.5rem;
 }
 
-/* Mobile footer layout */
 @media screen and (max-width: 567px) {
   .footer__container {
     grid-template-columns: 1fr;
@@ -1177,11 +1097,9 @@ img {
   width: 1em;
   height: 1em;
   vertical-align: -0.15em;
-  /* fill:white; */
   overflow: hidden;
 }
 
-/*========== SCROLL UP ==========*/
 .scrollup {
   position: fixed;
   right: 1rem;
@@ -1203,13 +1121,11 @@ img {
   color: #FFF;
 }
 
-/* Show scroll */
 .show-scroll {
   bottom: 5rem;
 }
 
 
-/*========== SCROLL BAR ==========*/
 ::-webkit-scrollbar {
   width: .60rem;
   background-color: var(--scroll-bar-color);
@@ -1226,8 +1142,6 @@ img {
 }
 
 
-/*==================== MEDIA QUERIES ====================*/
-/* For small devices */
 @media screen and (max-width: 350px) {
   .container {
       margin-left: var(--mb-1);
@@ -1288,7 +1202,6 @@ img {
   }
 }
 
-/* For medium devices */
 @media screen and (min-width: 568px) {
   .home__content {
       grid-template-columns: max-content 1fr 1fr;
@@ -1475,7 +1388,6 @@ img {
   }
 }
 
-/* For large devices */
 @media screen and (min-width: 1024px) {
   .header,
   .main,
@@ -1493,18 +1405,6 @@ img {
   }
   .portfolio__content {
       column-gap: 5rem;
-  }
-  .swiper-portfolio-icon {
-      font-size: 3.5rem;
-  }
-  .swiper-button-prev {
-      left: -3.5rem;
-  }
-  .swiper-button-next {
-      right: -3.5rem;
-  }
-  .swiper-container-horizontal > .swiper-pagination-bullets {
-      bottom: -4.5rem
   }
 
   .contact__form {

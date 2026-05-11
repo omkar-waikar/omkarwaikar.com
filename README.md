@@ -1,3 +1,7 @@
-Credits-
-Forked from https://github.com/ASouthernCat/responsive-portfolio-website.git
-Source -  https://github.com/bedimcode/responsive-portfolio-website-Alexa.git
+# Omkar Waikar Portfolio Website
+
+A responsive portfolio website built to showcase my skills, experience and projects along with my blogs and contact details.
+
+## Live Website Link
+
+- https://omkarwaikar.com/
